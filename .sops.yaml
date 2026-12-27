@@ -1,0 +1,9 @@
+keys:
+  - &me CHANGE-ME-your-age-public-key
+  - &framework CHANGE-ME-laptop-age-public-key
+creation_rules:
+  - path_regex: secrets/framework\.yaml$
+    key_groups:
+      - age:
+          - *me
+          - *framework

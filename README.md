@@ -1,0 +1,19 @@
+# nixos-config
+
+NixOS and Home Manager config for all my machines.
+
+- `hosts/`: one folder per machine
+- `modules/`: system features a host can import
+- `home/`: user config
+
+## Commands
+
+```sh
+try                 # apply until reboot
+rebuild             # apply permanently
+nh os rollback      # undo
+nix flake update    # update inputs, then rebuild
+nix fmt             # format
+```
+
+`git add` new files, or Nix won't see them.

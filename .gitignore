@@ -1,0 +1,11 @@
+# Nix
+result
+result-*
+.direnv/
+
+# Secrets
+*.key
+keys.txt
+
+# Local tooling
+.claude/
