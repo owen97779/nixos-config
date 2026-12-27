@@ -14,6 +14,7 @@ vim.o.clipboard = "unnamedplus"
 
 require("which-key").setup()
 require("gitsigns").setup()
+require("neo-tree").setup({ filesystem = { use_libuv_file_watcher = true } })
 
 local t = require("telescope.builtin")
 vim.keymap.set("n", "<leader>f", t.find_files, { desc = "Find file" })
@@ -21,6 +22,7 @@ vim.keymap.set("n", "<leader>g", t.live_grep, { desc = "Search text" })
 vim.keymap.set("n", "<leader>b", t.buffers, { desc = "Open buffers" })
 vim.keymap.set("n", "<leader>h", t.help_tags, { desc = "Search help" })
 vim.keymap.set("n", "<leader>k", t.keymaps, { desc = "Search keymaps" })
+vim.keymap.set("n", "<leader>e", "<cmd>Neotree toggle reveal<CR>", { desc = "File tree" })
 vim.keymap.set("n", "<Esc>", "<cmd>nohlsearch<CR>")
 
 vim.api.nvim_create_autocmd("FileType", {

@@ -49,5 +49,11 @@
       formatter.x86_64-linux = nixpkgs.legacyPackages.x86_64-linux.nixfmt-tree;
 
       nixosConfigurations = nixpkgs.lib.genAttrs [ "framework" ] mkHost;
+
+      homeConfigurations.pmcubuntu = inputs.home-manager.lib.homeManagerConfiguration {
+        pkgs = nixpkgs.legacyPackages.x86_64-linux;
+        extraSpecialArgs = { inherit username; };
+        modules = [ ./hosts/pmcubuntu ];
+      };
     };
 }

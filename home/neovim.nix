@@ -11,6 +11,9 @@
       which-key-nvim
       telescope-nvim
       plenary-nvim
+      neo-tree-nvim
+      nui-nvim
+      nvim-web-devicons
       nvim-lspconfig
       gitsigns-nvim
       nvim-treesitter.withAllGrammars

@@ -8,9 +8,18 @@ NixOS and Home Manager config for all my machines.
 
 ## Commands
 
+Defined in `home/default.nix`:
+
 ```sh
 try                 # apply until reboot
 rebuild             # apply permanently
+rebuild-pmcubuntu   # apply to pmcubuntu
+pmcubuntu           # open a repo on pmcubuntu
+```
+
+Standard:
+
+```sh
 nh os rollback      # undo
 nix flake update    # update inputs, then rebuild
 nix fmt             # format
