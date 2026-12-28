@@ -36,6 +36,7 @@ spawn-at-startup "waybar"
 
 spawn-sh-at-startup "brave & for i in $(seq 100); do niri msg windows | grep -q brave && break; sleep 0.2; done; ghostty"
 spawn-at-startup "discord"
+spawn-at-startup "Telegram"
 
 screenshot-path "~/Pictures/Screenshots/Screenshot from %Y-%m-%d %H-%M-%S.png"
 
@@ -47,6 +48,7 @@ window-rule {
 
 window-rule {
     match at-startup=true app-id="^discord"
+    match at-startup=true app-id="^org\\.telegram\\.desktop"
     open-on-workspace "personal"
     open-focused false
 }

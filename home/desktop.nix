@@ -49,6 +49,7 @@ in
 
   home.packages = [
     pkgs.discord
+    pkgs.telegram-desktop
     (pkgs.writeShellApplication {
       name = "snip";
       runtimeInputs = with pkgs; [
