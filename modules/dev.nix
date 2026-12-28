@@ -10,7 +10,6 @@
     k9s
     kubernetes-helm
     restic
-    uv
     gnumake
   ];
 }

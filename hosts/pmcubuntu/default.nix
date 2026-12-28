@@ -17,6 +17,7 @@ in
 {
   imports = [
     ../../home/neovim.nix
+    ../../home/projects.nix
     ../../home/tmux.nix
   ];
 
@@ -31,13 +32,18 @@ in
     ];
   };
 
+  nix = {
+    package = pkgs.nix;
+    settings.experimental-features = [
+      "nix-command"
+      "flakes"
+    ];
+  };
+
   programs.man.enable = false;
   xdg.mime.enable = false;
 
-  programs.neovim = {
-    extraPackages = [ pkgs.gopls ];
-    initLua = ''vim.lsp.enable("gopls")'';
-  };
+  programs.neovim.extraPackages = [ pkgs.gopls ];
 
   programs.tmux = {
     focusEvents = true; # lets Neovim notice files Claude has edited

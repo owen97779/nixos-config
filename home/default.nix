@@ -19,6 +19,7 @@ in
 {
   imports = [
     ./neovim.nix
+    ./projects.nix
     ./tmux.nix
     inputs.nix-index-database.homeModules.nix-index
   ];
@@ -80,10 +81,6 @@ in
   programs.lazygit.enable = true;
   programs.rbw.enable = true;
   programs.yazi.enable = true;
-  programs.direnv = {
-    enable = true;
-    nix-direnv.enable = true;
-  };
 
   home.packages = with pkgs; [
     pinentry-curses

@@ -5,6 +5,7 @@ NixOS and Home Manager config for all my machines.
 - `hosts/`: one folder per machine
 - `modules/`: system features a host can import
 - `home/`: user config
+- `templates/`: starting files for new projects
 
 ## Commands
 
@@ -15,6 +16,12 @@ try                 # apply until reboot
 rebuild             # apply permanently
 rebuild-pmcubuntu   # apply to pmcubuntu
 pmcubuntu           # open a repo on pmcubuntu
+```
+
+Defined in `home/projects.nix`:
+
+```sh
+new-project zig hello   # start a project (zig, python, go or c)
 ```
 
 Defined in `hosts/framework/wireguard.nix`:

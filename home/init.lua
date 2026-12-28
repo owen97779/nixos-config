@@ -29,7 +29,7 @@ vim.api.nvim_create_autocmd("FileType", {
   callback = function(args) pcall(vim.treesitter.start, args.buf) end,
 })
 
-vim.lsp.enable({ "nixd", "basedpyright", "bashls", "yamlls" })
+vim.lsp.enable({ "nixd", "basedpyright", "bashls", "yamlls", "zls", "gopls", "clangd" })
 vim.api.nvim_create_autocmd("LspAttach", {
   callback = function(args)
     vim.keymap.set("n", "gd", vim.lsp.buf.definition, { buffer = args.buf, desc = "Go to definition" })
