@@ -17,6 +17,13 @@ rebuild-pmcubuntu   # apply to pmcubuntu
 pmcubuntu           # open a repo on pmcubuntu
 ```
 
+Defined in `hosts/framework/wireguard.nix`:
+
+```sh
+vpn-up              # connect to the VPN
+vpn-down            # disconnect
+```
+
 Standard:
 
 ```sh

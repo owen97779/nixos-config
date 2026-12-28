@@ -3,6 +3,7 @@
   imports = [
     inputs.nixos-hardware.nixosModules.framework-amd-ai-300-series
     ./disk.nix
+    ./wireguard.nix
     ../../modules/autologin.nix
     ../../modules/desktop.nix
     ../../modules/backup.nix
